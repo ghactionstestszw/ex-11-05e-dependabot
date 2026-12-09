@@ -8,6 +8,6 @@
   },
   "dependencies": {
     "ms": "2.1.2",
-    "semver": "7.5.0"
+    "semver": "7.5.2"
   }
 }
