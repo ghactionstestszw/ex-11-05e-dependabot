@@ -1,0 +1,13 @@
+{
+  "name": "dependabot-demo",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ms": "2.1.2",
+    "semver": "7.5.0"
+  }
+}
